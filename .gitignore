@@ -1,0 +1,10 @@
+*.jpg
+*.png
+*.gif
+*.bmp
+*.txt
+*.yaml
+*.json
+
+*.pt
+*.onnx
